@@ -343,11 +343,11 @@ Instead, Penetrizzel uses SIMD software rendering:
 
 The FPS target is adjustable from 1 to 1000.
 
-On "real" hardware (e.g. my Ryzen 9 5900X), it easily hits **1000 FPS at approximately ~12% CPU load** for Console / Hyper_Wurm / Twilight\_Chess. clownMDEmu hits around 800 FPS.
+On "real" hardware (e.g. my Ryzen 9 5900X), it easily hits **1000 FPS at approximately ~10% CPU load** for Console / Hyper_Wurm / Twilight\_Chess. clownMDEmu hits around 993 FPS.
 
 ### Some statistics
 
-**Version ~~1.37~~ 1.38**
+**Version ~~1.37~~ ~~1.38~~ 1.39**
 
 #### Lines of Code * Penetrizzel
 
@@ -361,10 +361,10 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 3 -type f -name "*.asm" -exec cat {
 
 | File type | Lines |
 | --- | --- |
-| `.h` | 7,743 |
-| `.c` | 71,936 |
+| `.h` | 7,785 |
+| `.c` | 70,851 |
 | `.asm` | 5,511 |
-| **Total** | **85,190** |
+| **Total** | **84,147** |
 
 #### Lines of Code * Including clownMDEmu (via .pno), all custom libs, everything.
 
@@ -378,10 +378,10 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 20 -type f -name "*.asm" -exec cat 
 
 | File type | Lines |
 | --- | --- |
-| `.h` | 12,227 |
-| `.c` | 85,556 |
+| `.h` | 12,265 |
+| `.c` | 85,471 |
 | `.asm` | 5,511 |
-| **Total** | **103,294** |
+| **Total** | **102,247** |
 
 ---
 
