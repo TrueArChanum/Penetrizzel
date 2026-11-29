@@ -61,7 +61,7 @@
  * - includes Hyper-Wurm 🪱 & Twilight Chess ♟️ (PNO Games made for the Kernel).
  * - automatically saves Hyper-Wurm Score & Genesis Game Data, stored in "FAS objects" on the USB-Stick used to boot.
  * - no GPU support 💩... uses SIMD software rendering instead (AVX2 🚂, SSE2 🚚, or scalar fallback 🐢).
- * - 💾 Kernel-Size 1168752 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
+ * - 💾 Kernel-Size 1169168 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
  *
  * Limitations:
  * - xHCI (USB) stuff is a nightmare 🆘, and still pretty buggy ... (USB support is not reliable yet).
@@ -74,7 +74,7 @@
 
 
 
-// kernel.c     VERSION 1.38
+// kernel.c     VERSION 1.39
 
 #include <stdint.h>
 
@@ -427,6 +427,24 @@ static void kernel_pno_video_clear(void *context, uint8_t color)
     clear_back_buffer(color);
 }
 
+static void kernel_pno_video_fill8(void *context, uint8_t *dst, uint8_t value, uint32_t pixels)
+{
+    (void)context;
+    if (dst != NULL && pixels != 0u) simd_fill_scanline(dst, value, pixels);
+}
+
+static void kernel_pno_video_blit8(void *context, uint8_t *dst, const uint8_t *src, uint32_t pixels)
+{
+    (void)context;
+    if (dst != NULL && src != NULL && pixels != 0u) simd_blit8(dst, src, pixels);
+}
+
+static void kernel_pno_video_blit8_key(void *context, uint8_t *dst, const uint8_t *src, uint8_t transparent, uint32_t pixels)
+{
+    (void)context;
+    if (dst != NULL && src != NULL && pixels != 0u) simd_blit8_key(dst, src, transparent, pixels);
+}
+
 // two callbacks to expose and modify the kernel's sound preference
 static int32_t kernel_pno_audio_get_enabled(void *context)
 {
@@ -687,6 +705,10 @@ static void kernel_pno_services_init(void)
     g_pno_services.audio_asset_play         = kernel_pno_audio_asset_play;
     g_pno_services.audio_asset_stop         = kernel_pno_audio_asset_stop;
 
+    g_pno_services.video_fill8              = kernel_pno_video_fill8;
+    g_pno_services.video_blit8              = kernel_pno_video_blit8;
+    g_pno_services.video_blit8_key          = kernel_pno_video_blit8_key;
+
     g_pno_services.capabilities =
     PNO_CAP_MEMORY |
     PNO_CAP_LOG |
@@ -695,6 +717,7 @@ static void kernel_pno_services_init(void)
     PNO_CAP_STORAGE_WRITE |
     PNO_CAP_STORAGE_SYNC |
     PNO_CAP_VIDEO_PALETTE |
+    PNO_CAP_VIDEO_ACCEL |
     PNO_CAP_VIDEO |
     PNO_CAP_AUDIO |
     PNO_CAP_GAME_SAVE;
@@ -1339,7 +1362,7 @@ void kernel_start(void)
 
     kernel_reset_requested = false;
 
-    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1168752 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
+    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1169168 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
 
     kernel_main();
 
