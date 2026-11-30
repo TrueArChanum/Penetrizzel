@@ -345,7 +345,8 @@ The FPS target is adjustable from 1 to 1000.
 
 On "real" hardware (e.g. my Ryzen 9 5900X), it easily hits **1000 FPS at approximately ~10% CPU load** for Console / Hyper_Wurm / Twilight\_Chess. clownMDEmu hits around 993 FPS.
 
-### Some statistics
+<details>
+<summary>  🧮 Some statistics </summary>
 
 **Version ~~1.37~~ ~~1.38~~ 1.39**
 
@@ -382,6 +383,8 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 20 -type f -name "*.asm" -exec cat 
 | `.c` | 85,471 |
 | `.asm` | 5,511 |
 | **Total** | **102,247** |
+
+</details>
 
 ---
 
