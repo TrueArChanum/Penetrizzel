@@ -596,7 +596,7 @@ All these issues should be fixed by "turning OFF" the power of the computer, tho
 <details>
 <summary>  🫣 For people who care... </summary>
 
-I dislike long loading times, unresponsive menus, and 95% of modern EDV "Tools".
+I dislike long loading times, unresponsive menus, and 95% of modern "Electronic Data Processing stuff".
 
 MS Word, Adobe Acrobat, u name it, I hate it.
 
