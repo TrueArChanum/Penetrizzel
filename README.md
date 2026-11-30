@@ -593,7 +593,8 @@ All these issues should be fixed by "turning OFF" the power of the computer, tho
 <a name="penetrizzel-about"></a>
 ## 👨‍💻 About Me
 
-For people who care...
+<details>
+<summary>  🫣 For people who care... </summary>
 
 I dislike long loading times, unresponsive menus, and 95% of modern EDV "Tools".
 
@@ -639,6 +640,8 @@ I challenge u\! ⚔️
 **Please fix modern software\!**
 
 P.S. I don't like smartphones either. 📵
+
+</details>
 
 ---
 
