@@ -4,7 +4,7 @@
 
 ## 💾 What is Penetrizzel?
 
-<img width="640" height="480" alt="help_banner" src="https://github.com/user-attachments/assets/eb422457-bde1-48a4-8d4b-816732bb42f6" />
+<img width="639" height="333" alt="help_banner" src="https://github.com/user-attachments/assets/32af6d61-2900-4c9b-8f1b-062fa3750584" />
 
 Penetrizzel is a self-contained, retro-inspired toy operating system for developing and running games and applications, including SEGA Genesis games.
 
