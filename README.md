@@ -4,6 +4,8 @@
 
 ## 💾 What is Penetrizzel?
 
+<img width="640" height="480" alt="help_banner" src="https://github.com/user-attachments/assets/eb422457-bde1-48a4-8d4b-816732bb42f6" />
+
 Penetrizzel is a self-contained, retro-inspired toy operating system for developing and running games and applications, including SEGA Genesis games.
 
 Written in freestanding C99 and Assembly (NASM), without relying on external frameworks or dependencies such as Godot, Unity, Unreal Engine, SDL3, or Raylib.
