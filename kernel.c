@@ -61,7 +61,7 @@
  * - includes Hyper-Wurm 🪱 & Twilight Chess ♟️ (PNO Games made for the Kernel).
  * - automatically saves Hyper-Wurm Score & Genesis Game Data, stored in "FAS objects" on the USB-Stick used to boot.
  * - no GPU support 💩... uses SIMD software rendering instead (AVX2 🚂, SSE2 🚚, or scalar fallback 🐢).
- * - 💾 Kernel-Size 1169168 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
+ * - 💾 Kernel-Size 1169680 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
  *
  * Limitations:
  * - xHCI (USB) stuff is a nightmare 🆘, and still pretty buggy ... (USB support is not reliable yet).
@@ -74,7 +74,7 @@
 
 
 
-// kernel.c     VERSION 1.39
+// kernel.c     VERSION 1.40
 
 #include <stdint.h>
 
@@ -783,6 +783,54 @@ static void kernel_program_active_changed(void *context, const char *old_name, c
     #endif
 }
 
+// HACK for Chess FEN
+static bool kernel_pno_key_to_text(uint32_t key, bool shift, uint32_t *codepoint)
+{
+    if (codepoint == NULL)
+        return false;
+
+    // Letters
+    if (key >= PNO_KEY_A && key <= PNO_KEY_Z)
+    {
+        uint32_t c = (uint32_t)'a' + (key - PNO_KEY_A);
+
+        if (shift)
+            c = (uint32_t)'A' + (key - PNO_KEY_A);
+
+        *codepoint = c;
+        return true;
+    }
+
+    // Numbers
+    if (key >= PNO_KEY_0 && key <= PNO_KEY_9)
+    {
+        *codepoint = (uint32_t)'0' + (key - PNO_KEY_0);
+        return true;
+    }
+
+    switch (key)
+    {
+        case PNO_KEY_SPACE:
+            *codepoint = ' ';
+            return true;
+
+        case PNO_KEY_MINUS:
+            *codepoint = '-';
+            return true;
+
+        case PNO_KEY_SLASH:
+            *codepoint = '/';
+            return true;
+
+        case PNO_KEY_PERIOD:
+            *codepoint = '.';
+            return true;
+
+        default:
+            return false;
+    }
+}
+
 static void kernel_program_runtime_update(uint32_t delta_ticks)
 {
     KeyEvent key_event;
@@ -872,7 +920,27 @@ static void kernel_program_runtime_update(uint32_t delta_ticks)
             event.value = down ? 1 : 0;
             event.ticks = g_ticks;
 
+            // HACK for chess FEN:
             (void)ProgramManager_DispatchEvent(&event);
+
+            // Generate text input on key-down.
+            if (down)
+            {
+                uint32_t codepoint;
+
+                bool shift = g_pno_key_state[PNO_KEY_SHIFT];
+
+                if (kernel_pno_key_to_text(key, shift, &codepoint))
+                {
+                    PNO_Event text_event = {0};
+
+                    text_event.type = PNO_EVENT_TEXT;
+                    text_event.code = codepoint;
+                    text_event.ticks = g_ticks;
+
+                    (void)ProgramManager_DispatchEvent(&text_event);
+                }
+            }
         }
     }
 
@@ -1358,11 +1426,9 @@ void kernel_start(void)
 
     cpu_sti();
 
-    clear_back_buffer(0);   // obsolete? cause kernel_pno_services_init() ?
-
     kernel_reset_requested = false;
 
-    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1169168 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
+    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1169680 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
 
     kernel_main();
 
