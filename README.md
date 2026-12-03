@@ -54,7 +54,7 @@ Making even simple Games is rly hard; i want to deliver a platform which makes i
 
 More Examples: Not a fan, when i try to shutdown my Computer, but Windows 11 decides to do "do stuff" for 10 more minutes... 
 
-// I rly did like Win 7 - i wish id' come back! xD
+// I rly did like Win 7 - i wish it'd' come back! xD
 
 🔮 Future Ideas of a madman (Unimplemented)
 
