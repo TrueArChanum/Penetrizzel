@@ -351,7 +351,7 @@ On "real" hardware (e.g. my Ryzen 9 5900X), it easily hits **1000 FPS at approxi
 <details>
 <summary>  🧮 Some statistics </summary>
 
-**Version ~~1.37~~ ~~1.38~~ 1.39**
+**Version 1.41**
 
 #### Lines of Code * Penetrizzel
 
@@ -365,10 +365,10 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 3 -type f -name "*.asm" -exec cat {
 
 | File type | Lines |
 | --- | --- |
-| `.h` | 7,785 |
-| `.c` | 70,851 |
+| `.h` | 7,779 |
+| `.c` | 70,713 |
 | `.asm` | 5,511 |
-| **Total** | **84,147** |
+| **Total** | **84,003** |
 
 #### Lines of Code * Including clownMDEmu (via .pno), all custom libs, everything.
 
@@ -382,10 +382,10 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 20 -type f -name "*.asm" -exec cat 
 
 | File type | Lines |
 | --- | --- |
-| `.h` | 12,265 |
-| `.c` | 85,471 |
+| `.h` | 12,259 |
+| `.c` | 84,333 |
 | `.asm` | 5,511 |
-| **Total** | **102,247** |
+| **Total** | **102,103** |
 
 </details>
 
