@@ -61,7 +61,7 @@
  * - includes Hyper-Wurm 🪱 & Twilight Chess ♟️ (PNO Games made for the Kernel).
  * - automatically saves Hyper-Wurm Score & Genesis Game Data, stored in "FAS objects" on the USB-Stick used to boot.
  * - no GPU support 💩... uses SIMD software rendering instead (AVX2 🚂, SSE2 🚚, or scalar fallback 🐢).
- * - 💾 Kernel-Size 1169680 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
+ * - 💾 Kernel-Size 1170800 bytes, 🎮 ROM 6291456 bytes, 🎶 (compressed) Audio_Blob (for Twilight Chess) 56604160 bytes. // hm... it's like 88% Audio Data xD
  *
  * Limitations:
  * - xHCI (USB) stuff is a nightmare 🆘, and still pretty buggy ... (USB support is not reliable yet).
@@ -74,7 +74,7 @@
 
 
 
-// kernel.c     VERSION 1.40
+// kernel.c     VERSION 1.41
 
 #include <stdint.h>
 
@@ -503,6 +503,12 @@ static int32_t PNO_ABI_CALL kernel_game_save_unregister(void *context)
     return game_save_unregister_provider() ? 0 : -1;
 }
 
+static int32_t kernel_pno_request_exit(void *context)
+{
+    (void)context;  // deliberately ignored
+    return ProgramManager_RequestExit() == PM_OK ? 0 : -1;
+}
+
 //ROM loading callback
 static bool g_genesis_rom_loaded;
 static uint32_t g_genesis_rom_size;
@@ -709,6 +715,8 @@ static void kernel_pno_services_init(void)
     g_pno_services.video_blit8              = kernel_pno_video_blit8;
     g_pno_services.video_blit8_key          = kernel_pno_video_blit8_key;
 
+    g_pno_services.request_exit             = kernel_pno_request_exit;
+
     g_pno_services.capabilities =
     PNO_CAP_MEMORY |
     PNO_CAP_LOG |
@@ -720,7 +728,8 @@ static void kernel_pno_services_init(void)
     PNO_CAP_VIDEO_ACCEL |
     PNO_CAP_VIDEO |
     PNO_CAP_AUDIO |
-    PNO_CAP_GAME_SAVE;
+    PNO_CAP_GAME_SAVE |
+    PNO_CAP_APP_EXIT;
 }
 
 //BEGIN generic kernel callbacks
@@ -1428,7 +1437,7 @@ void kernel_start(void)
 
     kernel_reset_requested = false;
 
-    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1169680 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
+    kprintf("kernel footprint: %u bytes\n", (uint32_t)(&kernel_end - &__kernel_start)); // 💾 1170800 bytes, ROM 6291456 bytes, Audio_Blob (for Twilight Chess) 56604160
 
     kernel_main();
 
