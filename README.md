@@ -48,7 +48,7 @@ Take a peek at the [kernel.c](kernel.c) * the heart of Penetrizzel.
 
 ---
 
-## Why Penetrizzel?
+## Why Penetrizzel ❓
 
 Making even simple Games is rly hard; i want to deliver a platform which makes it easy to develop a simple 2D "retro-like" Game.
 
