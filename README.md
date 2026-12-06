@@ -54,7 +54,7 @@ Making even simple Games is rly hard; i want to deliver a platform which makes i
 
 More Examples: Not a fan, when i try to shutdown my Computer, but Windows 11 decides to do "do stuff" for 10 more minutes... 
 
-// I rly did like Win 7 - i wish it'd' come back! xD
+> // I rly did like Win 7 - i wish it'd' come back! xD
 
 🔮 Future Ideas of a madman (Unimplemented)
 
@@ -148,7 +148,7 @@ sometimes Images;
 
 sometimes embedded videos;
 
-//we could handle these two later.
+> //we could handle these two later.
 
 and 98% of the "other" stuff is not rly "wanted" by "us" users!
 
@@ -177,7 +177,7 @@ Why should an AI running inside an operating system be treated like an app, rath
 
 https://github.com/user-attachments/assets/53c9cac3-6f7c-419e-833e-53b37a8182fa
 
-CHAOS IS MY MASTER!
+> CHAOS IS MY MASTER!
 </details>
 
 ---
@@ -395,7 +395,7 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 20 -type f -name "*.asm" -exec cat 
 
 **[🦠 ☢️ Download the latest release](https://github.com/TrueArChanum/Penetrizzel/releases/latest)**
 
-//NOTE: Only ONE image is required.
+> //NOTE: Only ONE image is required.
 
 | Image | Boot mode | Size |
 | --- | --- | --- |
@@ -428,7 +428,7 @@ The USB stick uses a shared raw disk layout for both BIOS and UEFI builds.
 
 Boot infrastructure differs, but kernel assets occupy identical LBAs (Logical block addressing) in both images.
 
-//NOTE: i intend to change this in the future, towards a smarter layout...
+> //NOTE: i intend to change this in the future, towards a smarter layout...
 
 ## 🗺️ Disk Layout
 
@@ -519,7 +519,8 @@ There is:
 - No HDD/SSD storage driver.
 - No network communication.
 
-It's not Windows 11      // Dear Microsoft, pls fix Windows! 🤗
+It's not Windows 11      
+> // Dear Microsoft, pls fix Windows! 🤗
 
 _NOTE: Firmware-level components such as Intel Management Engine and similar "spy" technologies are outside the scope of these OS-level claims._
 
