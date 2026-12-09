@@ -1,6 +1,6 @@
 # 🏗️ Building Penetrizzel 🚧
 
-This document describes how to assemble and build **Penetrizzel**, a retro-inspired TOY operating system.
+This document describes how to assemble and build [**Penetrizzel**](https://github.com/TrueArChanum/Penetrizzel), a retro-inspired TOY operating system.
 
 Before building the kernel, a few external assets and repositories need to be assembled manually.
 
