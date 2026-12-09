@@ -8,20 +8,24 @@ Before building the kernel, a few external assets and repositories need to be as
 
 ## 0. Build Requirements 🛠️
 
-Supported Environment
-
 # Currently supported and tested environment:
-- Arch Linux (native)
-The build system uses Bash and GNU/Linux utilities. It is designed around an Arch Linux toolchain.
 
-Windows is currently not natively supported (Skill issue).
-Windows 11 users may try using WSL2 with an Arch Linux environment. However, QEMU graphics/audio support and the required GUI integration must also be configured.
+- Arch Linux 🧊
+- 
+The build system uses Bash and GNU/Linux utilities.
+It is designed around an Arch Linux toolchain.
 
-Ubuntu and other Linux distributions may require modifications to build.sh, particularly because some GNU-EFI and OVMF paths are hardcoded.
+> Windows is currently not natively supported (Skill issue).
+> Windows 11 users may try using WSL2 with an Arch Linux environment.
+> However, QEMU graphics/audio support and the required GUI integration must also be configured.
+> 
+> Ubuntu and other Linux distributions may require modifications to build.sh, particularly because some GNU-EFI and OVMF paths are hardcoded.
 
 # Required Packages (Arch Linux)
 
 Install the required dependencies:
+
+```
 sudo pacman -S \
     mtools \
     dosfstools \
@@ -32,6 +36,7 @@ sudo pacman -S \
     nasm \
     gcc \
     binutils
+```
 
 ---
 
