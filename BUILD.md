@@ -1,4 +1,4 @@
-# Building Penetrizzel
+# 🏗️ Building Penetrizzel 🚧
 
 This document describes how to assemble and build **Penetrizzel**, a retro-inspired TOY operating system.
 
