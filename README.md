@@ -402,7 +402,9 @@ find ~/Desktop/Penetrizzel/Kernel/ -maxdepth 20 -type f -name "*.asm" -exec cat 
 | `disk.img` | Legacy BIOS | 84 MiB |
 | `uefi.img` | UEFI | 84 MiB |
 
-Detailed installation instructions: [INSTALLATION.md](INSTALLATION.md)
+Detailed installation instructions: 
+
+See [INSTALLATION.md](INSTALLATION.md).
 
 ### QEMU 🦩 // I am pretty sure...that this is the correct bird...
 
