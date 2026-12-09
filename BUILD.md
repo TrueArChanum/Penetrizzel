@@ -4,6 +4,42 @@ This document describes how to assemble and build [**Penetrizzel**](https://gith
 
 Before building the kernel, a few external assets and repositories need to be assembled manually.
 
+---
+
+## 0. Build Requirements 🛠️
+
+Supported Environment
+
+# Currently supported and tested environment:
+- Arch Linux (native)
+The build system uses Bash and GNU/Linux utilities. It is designed around an Arch Linux toolchain.
+
+Windows is currently not natively supported (Skill issue).
+Windows 11 users may try using WSL2 with an Arch Linux environment. However, QEMU graphics/audio support and the required GUI integration must also be configured.
+
+Ubuntu and other Linux distributions may require modifications to build.sh, particularly because some GNU-EFI and OVMF paths are hardcoded.
+
+# Required Packages (Arch Linux)
+
+Install the required dependencies:
+sudo pacman -S \
+    mtools \
+    dosfstools \
+    parted \
+    edk2-ovmf \
+    qemu-system-x86 \
+    gnu-efi \
+    nasm \
+    gcc \
+    binutils
+
+---
+
+**Important:
+Create a new folder called "Penetrizzel" and put the Kernel folder inside it!
+
+---
+
 ## 1. Download the Audio Blob 🎼
 > //NOTE: it is used for Twilight_Chess only
 
