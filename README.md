@@ -427,11 +427,6 @@ Open-sourcing parts or potentially all of the project remains a possibility for 
 
 - [`Kernel/LICENSE.txt`](Kernel/LICENSE.txt)
 - [`Kernel/ROM/ROM_LICENSE.txt`](Kernel/ROM/ROM_LICENSE.txt)
--
--
-
-
-
 
 # 💾 USB Stick Layout
 
