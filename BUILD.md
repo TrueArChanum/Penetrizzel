@@ -125,7 +125,13 @@ Kernel/
 The build script also requires the Genesis ROM image.
 
 Make sure the following file exists:
-Kernel/ROM/ROM.bin
+
+```
+Kernel/
+└── ROM/
+    └── ROM.bin
+```
+
 The ROM must not be empty and must have an even file size.
 
 Get the FAT_TOFU ROM here: [ROM.bin](ROM.bin)
