@@ -328,7 +328,7 @@ or
 python replace_rom.py uefi.img ROM.bin
 ```
 
-See the accompanying [`Kernel/ROM/replace_rom_README.txt`](Kernel/ROM/replace_rom_README.txt) for additional details.
+See the accompanying [replace_rom_README.txt](https://github.com/TrueArChanum/Penetrizzel/blob/main/Kernel/ROM/replace_rom_README.txt) for additional details.
 
 ---
 
