@@ -46,7 +46,8 @@ sudo pacman -S \
 
 ---
 
-###Important! ⚠️
+### Important! ⚠️
+
 Create a new folder called "Penetrizzel" and put the "Kernel" folder inside it!
 
 ---
