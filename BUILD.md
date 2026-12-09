@@ -4,7 +4,8 @@ This document describes how to assemble and build [**Penetrizzel**](https://gith
 
 Before building the kernel, a few external assets and repositories need to be assembled manually.
 
-## 1. Download the Audio Blob 🦠
+## 1. Download the Audio Blob 🎼
+> //NOTE: it is used for Twilight_Chess only
 
 Navigate to the [Penetrizzel Releases](https://github.com/TrueArChanum/Penetrizzel/releases) section.
 
