@@ -150,6 +150,27 @@ The ROM must not be empty and must have an even file size.
 
 Once all external assets have been assembled and the PNO applications have been compiled, the kernel is ready to build.
 
+```
+Penetrizzel/
+└── Kernel/
+    ├── build.sh
+    ├── linker.ld
+    ├── kernel.c
+    ├── (...more...)
+    │
+    ├── PNO/
+    │   ├── clown.pno
+    │   ├── wurm.pno
+    │   └── chess.pno
+    │
+    ├── ROM/
+    │   └── ROM.bin
+    │
+    └── games/
+        └── Twilight_Chess/
+            └── twilight_chess.audio.lz4
+```
+
 Open a terminal in the repository root and enter the Kernel directory:
 
 ```
