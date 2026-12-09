@@ -45,9 +45,9 @@ Each of the three PNO applications must be compiled individually.
 
 Compile:
 
-1. `Clown.pno`    [**Clown.pno**](https://github.com/TrueArChanum/Clown.pno)
-2. `wurm.pno`     [**wurm.pno**](https://github.com/TrueArChanum/wurm.pno)
-3. `chess.pno`    [**chess.pno**](https://github.com/TrueArChanum/chess.pno)
+1. [**Clown.pno**](https://github.com/TrueArChanum/Clown.pno)
+2. [**wurm.pno**](https://github.com/TrueArChanum/wurm.pno)
+3. [**chess.pno**](https://github.com/TrueArChanum/chess.pno)
 
 Once compiled, copy the resulting `.pno` binaries into:
 
