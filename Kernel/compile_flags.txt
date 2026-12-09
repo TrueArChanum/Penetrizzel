@@ -1,0 +1,10 @@
+-I.
+-Iinclude
+-Iemulator
+-Iemulator/frontend
+-Iemulator/clownmdemu-core/source
+-Iemulator/clownmdemu-core/libraries
+-Iemulator/clownmdemu-core/libraries/clown68000/source
+-Iemulator/clownmdemu-core/libraries/clownz80/source
+-Igames/Twilight_Chess
+-Igames/Hyper_Wurm
