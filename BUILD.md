@@ -159,13 +159,13 @@ cd Kernel
 ### UEFI
 
 ```
-./build uefi
+./build.sh uefi
 ```
 
 ### Legacy BIOS 
 
 ```
-./build bios
+./build.sh bios
 ```
 
 The build script automatically builds the kernel and launches the resulting system using **QEMU**. 🦩
