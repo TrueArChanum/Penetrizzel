@@ -83,9 +83,7 @@ Run the build script from the project root directory.
 ./build bios
 ```
 
-The build script automatically builds the kernel and launches the resulting system using **QEMU**.
-
-No additional manual QEMU invocation is required.
+The build script automatically builds the kernel and launches the resulting system using **QEMU**. 🦩
 
 ---
 
