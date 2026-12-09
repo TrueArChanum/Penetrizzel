@@ -85,7 +85,7 @@ Kernel/
         └── twilight_chess.audio.lz4
 ```
 
-### Credits ❤️‍🔥
+### Credits (twilight_chess.audio.lz4) ❤️‍🔥
 
 - [CREDITS.txt](https://github.com/TrueArChanum/chess.pno/blob/main/games/Twilight_Chess/CREDITS.txt)
 
