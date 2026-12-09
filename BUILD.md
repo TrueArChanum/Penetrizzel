@@ -25,6 +25,7 @@ It is designed around an Arch Linux toolchain.
 > 💩
 > 
 > Ubuntu and other Linux distributions may require modifications to build.sh, particularly because some GNU-EFI and OVMF paths are hardcoded.
+> 🐧
 
 # Required Packages (Arch Linux)
 
