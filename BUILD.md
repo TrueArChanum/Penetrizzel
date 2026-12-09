@@ -55,6 +55,8 @@ Penetrizzel/
 └── Kernel/
 ```
 
+<img width="1173" height="511" alt="File_Layout" src="https://github.com/user-attachments/assets/4bb9e746-d916-4987-85bc-0fef9622f445" />
+
 > ...ye...i forgot that... -.-
 
 ---
