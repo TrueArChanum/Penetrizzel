@@ -31,9 +31,9 @@ Kernel/
 
 The following three applications are maintained in separate repositories:
 
-- `Clown.pno`
-- `wurm.pno`
-- `chess.pno`
+1. [**Clown.pno**](https://github.com/TrueArChanum/Clown.pno)
+2. [**wurm.pno**](https://github.com/TrueArChanum/wurm.pno)
+3. [**chess.pno**](https://github.com/TrueArChanum/chess.pno)
 
 Download or clone the corresponding repositories and copy their contents into the main `Kernel/` directory.
 
@@ -45,9 +45,9 @@ Each of the three PNO applications must be compiled individually.
 
 Compile:
 
-1. [**Clown.pno**](https://github.com/TrueArChanum/Clown.pno)
-2. [**wurm.pno**](https://github.com/TrueArChanum/wurm.pno)
-3. [**chess.pno**](https://github.com/TrueArChanum/chess.pno)
+- `Clown.pno`
+- `wurm.pno`
+- `chess.pno`
 
 Once compiled, copy the resulting `.pno` binaries into:
 
