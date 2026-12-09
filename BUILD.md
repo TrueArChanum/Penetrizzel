@@ -46,7 +46,7 @@ Each of the three PNO applications must be compiled individually.
 
 Compile:
 
-- `Clown.pno`
+- `clown.pno`    // lower case; not "Clown.pno" !
 - `wurm.pno`
 - `chess.pno`
 
