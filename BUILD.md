@@ -85,6 +85,10 @@ Kernel/
         └── twilight_chess.audio.lz4
 ```
 
+### Credits ❤️‍🔥
+
+- [CREDITS.txt](https://github.com/TrueArChanum/chess.pno/blob/main/games/Twilight_Chess/CREDITS.txt)
+
 ---
 
 ## 2. Obtain the External PNO Sources 🎁
