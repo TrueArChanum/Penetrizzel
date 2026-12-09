@@ -410,6 +410,10 @@ You can also run Penetrizzel using QEMU.
 
 See [QEMU.md](QEMU.md) for the recommended command line and configuration.
 
+If u dont wanna use the pre-compiled images, just build it urself:
+
+See [BUILD.md](BUILD.md)!
+
 ---
 
 ### 📜 Licensing & Development Philosophy
