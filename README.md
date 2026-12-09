@@ -427,8 +427,8 @@ i cannot take it back; that's why i wanna back "small steps" first.
 
 Open-sourcing parts or potentially all of the project remains a possibility for the future.
 
-- [`Kernel/LICENSE.txt`](Kernel/LICENSE.txt)
-- [`Kernel/ROM/ROM_LICENSE.txt`](Kernel/ROM/ROM_LICENSE.txt)
+- [LICENSE.txt](https://github.com/TrueArChanum/Penetrizzel/blob/main/Kernel/LICENSE.txt)
+- [ROM_LICENSE.txt](https://github.com/TrueArChanum/Penetrizzel/blob/main/Kernel/ROM/ROM_LICENSE.txt)
 
 # 💾 USB Stick Layout
 
