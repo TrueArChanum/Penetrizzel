@@ -4,7 +4,7 @@ This document describes how to assemble and build **Penetrizzel**, a retro-inspi
 
 Before building the kernel, a few external assets and repositories need to be assembled manually.
 
-## 1. Download the Audio Blob
+## 1. Download the Audio Blob 🦠
 
 Navigate to the [Penetrizzel Releases](https://github.com/TrueArChanum/Penetrizzel/releases) section.
 
@@ -27,7 +27,7 @@ Kernel/
         └── twilight_chess.audio.lz4
 ```
 
-## 2. Obtain the External PNO Sources
+## 2. Obtain the External PNO Sources 🎁
 
 The following three applications are maintained in separate repositories:
 
@@ -39,7 +39,7 @@ Download or clone the corresponding repositories and copy their contents into th
 
 After assembling everything, the relevant source files should be available inside the kernel directory.
 
-## 3. Compile the PNO Applications
+## 3. Compile the PNO Applications 🖨️
 
 Each of the three PNO applications must be compiled individually.
 
@@ -65,7 +65,7 @@ Kernel/
     └── chess.pno
 ```
 
-## 4. Build and Run Penetrizzel
+## 4. Build and Run Penetrizzel ⚙️
 
 Once all external assets have been assembled and the PNO applications have been compiled, the kernel is ready to build.
 
@@ -77,7 +77,7 @@ Run the build script from the project root directory.
 ./build uefi
 ```
 
-### Legacy BIOS
+### Legacy BIOS 
 
 ```
 ./build bios
@@ -89,14 +89,14 @@ No additional manual QEMU invocation is required.
 
 ---
 
-## Build Complete!
+## Build Complete! 👏 🎂
 
 That's it!
 
 Penetrizzel should now boot in QEMU with the assembled applications and assets:
 
 - **clownMDEmu** –> SEGA Genesis emulator
-- **Hyper-Wurm** –> Arcade game
+- **Hyper-Wurm** –> Ancient Arcade game
 - **Twilight Chess** –> Chess with "Shining Force like" Pieces.
 
 Enjoy exploring Penetrizzel!
