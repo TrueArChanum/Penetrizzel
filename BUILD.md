@@ -77,6 +77,8 @@ Kernel/
         └── twilight_chess.audio.lz4
 ```
 
+---
+
 ## 2. Obtain the External PNO Sources 🎁
 
 The following three applications are maintained in separate repositories:
@@ -88,6 +90,8 @@ The following three applications are maintained in separate repositories:
 Download or clone the corresponding repositories and copy their contents into the main `Kernel/` directory.
 
 After assembling everything, the relevant source files should be available inside the kernel directory.
+
+---
 
 ## 3. Compile the PNO Applications 🖨️
 
@@ -115,6 +119,8 @@ Kernel/
     └── chess.pno
 ```
 
+---
+
 ### 4. Prepare the Genesis ROM 🎮
 The build script also requires the Genesis ROM image.
 
@@ -123,6 +129,8 @@ Kernel/ROM/ROM.bin
 The ROM must not be empty and must have an even file size.
 
 Get the FAT_TOFU ROM here: [ROM.bin](ROM.bin)
+
+---
 
 ## 5. Build and Run Penetrizzel ⚙️
 
