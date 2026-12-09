@@ -148,7 +148,11 @@ Get the FAT_TOFU ROM here: [ROM.bin](ROM.bin)
 
 Once all external assets have been assembled and the PNO applications have been compiled, the kernel is ready to build.
 
-Run the build script from the project root directory.
+Open a terminal in the repository root and enter the Kernel directory:
+
+```
+cd Kernel
+```
 
 ### UEFI
 
@@ -163,6 +167,8 @@ Run the build script from the project root directory.
 ```
 
 The build script automatically builds the kernel and launches the resulting system using **QEMU**. 🦩
+
+> //NOTE: The build script cleans previous object files and generated build artifacts before starting a new build.
 
 ---
 
