@@ -11,7 +11,7 @@ Before building the kernel, a few external assets and repositories need to be as
 # Currently supported and tested environment:
 
 - Arch Linux 🧊
-- 
+
 The build system uses Bash and GNU/Linux utilities.
 It is designed around an Arch Linux toolchain.
 
