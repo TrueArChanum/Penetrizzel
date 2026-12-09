@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/242446cf-a66e-444b-886d-2a7d05680523
 
 Curious about what's under the hood?
 
-Take a peek at the [Kernel/kernel.c](Kernel/kernel.c) * the heart of Penetrizzel.
+Take a peek at the [`Kernel/kernel.c`](Kernel/kernel.c) * the heart of Penetrizzel.
 
 ---
 
