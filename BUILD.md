@@ -140,7 +140,7 @@ Kernel/
 
 The ROM must not be empty and must have an even file size.
 
-Get the FAT_TOFU ROM here: [ROM.bin](ROM.bin)
+🍔 Get the FAT_TOFU ROM here: [ROM.bin](ROM.bin)
 
 ---
 
