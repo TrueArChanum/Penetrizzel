@@ -48,7 +48,7 @@ sudo pacman -S \
 
 ### Important! ⚠️
 
-Create a new folder called "Penetrizzel" and put the "Kernel" folder inside it!
+Create a new folder called "Penetrizzel" and put the "Kernel" folder inside it! Or rename "Penetrizzel-main" folder to just "Penetrizzel".
 > ...ye...i forgot that... -.-
 
 ```
@@ -122,6 +122,8 @@ Once compiled, copy the resulting `.pno` binaries into:
 ```
 Kernel/PNO/
 ```
+
+> //NOTE: U might need to create the "PNO" folder!
 
 The resulting directory structure should look similar to this:
 
