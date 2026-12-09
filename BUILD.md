@@ -115,6 +115,8 @@ Compile:
 - `wurm.pno`
 - `chess.pno`
 
+> //NOTE: Do not forget to make all scripts executable!
+
 Once compiled, copy the resulting `.pno` binaries into:
 
 ```
