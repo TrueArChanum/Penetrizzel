@@ -328,7 +328,7 @@ or
 python replace_rom.py uefi.img ROM.bin
 ```
 
-See the accompanying `replace_rom_README.txt` for additional details.
+See the accompanying [`Kernel/ROM/replace_rom_README.txt`](Kernel/ROM/replace_rom_README.txt) for additional details.
 
 ---
 
@@ -424,6 +424,13 @@ This project is currently developed as proprietary, closed-source software, caus
 i cannot take it back; that's why i wanna back "small steps" first.
 
 Open-sourcing parts or potentially all of the project remains a possibility for the future.
+
+- [`Kernel/LICENSE.txt`](Kernel/LICENSE.txt)
+- [`Kernel/ROM/ROM_LICENSE.txt`](Kernel/ROM/ROM_LICENSE.txt)
+-
+-
+
+
 
 
 # 💾 USB Stick Layout
