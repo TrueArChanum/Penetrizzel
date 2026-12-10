@@ -217,4 +217,6 @@ Enjoy exploring Penetrizzel!
 
 > //NOTE: If u have the balls to boot Penetrizzel on real hardware and run into issues or Errors, pls let me know.
 
+⛧ Best regards,
 
+ArChanum
