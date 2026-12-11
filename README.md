@@ -191,7 +191,7 @@ https://github.com/user-attachments/assets/53c9cac3-6f7c-419e-833e-53b37a8182fa
 - UEFI 64-bit boot support.
 - No paging.
 - No multithreading / SMP.
-- VGA MODE-X, 320 × 240, 8-bit framebuffer.  (640 x 480 in UEFI)
+- VGA MODE-X, 320 × 240, 8-bit framebuffer. (640 x 480 in UEFI)
 - Four memory planes and page flipping.
 - PS/2 keyboard support via IRQ1.
 - Basic PCI support.
